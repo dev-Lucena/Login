@@ -1,0 +1,4 @@
+# Ambiente de Demonstração — bloquear indexação completa
+User-agent: *
+Disallow: /
+

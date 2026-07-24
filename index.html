@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; font-src 'self' https://cdn.boxicons.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://cdn.boxicons.com https://fonts.googleapis.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; form-action 'none';"
+    />
+    <link
+      href="https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Login - VLS 2025</title>
+  </head>
+  <body>
+    <div class="estrelas" aria-hidden="true"></div>
+
+    <!-- Banner de Aviso - Ambiente de Demonstração -->
+    <div class="demo-banner" id="demoBanner" role="alert">
+      <span class="demo-banner-icon">🔒</span>
+      <span class="demo-banner-text">
+        <strong>Ambiente de Demonstração</strong> — Este login é apenas para fins ilustrativos. 
+        <em>Não utilize senhas reais.</em>
+      </span>
+      <button class="demo-banner-close" id="demoBannerClose" aria-label="Fechar aviso">&times;</button>
+    </div>
+
+    <main class="Formulario">
+      <h1>LOGIN</h1>
+      <form id="loginForm" novalidate>
+        <label for="username">Usuário:</label>
+
+        <div class="caixa-formulario">
+          <input
+            type="text"
+            placeholder="Nome de Usuário"
+            id="username"
+            name="username"
+            autocomplete="username"
+            required
+          />
+          <i class="bx bxs-user"></i>
+        </div>
+
+        <label for="password">Senha:</label>
+        <div class="caixa-formulario">
+          <input
+            type="password"
+            placeholder="Senha"
+            id="password"
+            name="password"
+            autocomplete="current-password"
+            required
+          />
+          <i class="bx bx-lock" id="passwordToggle"></i>
+        </div>
+
+        <div class="caixa-lembrar-esqueci">
+          <label>
+            <input type="checkbox" id="lembrarCheckbox" />
+            Lembrar
+          </label>
+          <a href="javascript:void(0)" class="link-placeholder" aria-label="Recuperar senha (indisponível no demo)">Esqueci minha senha</a>
+        </div>
+
+        <button type="submit" id="submitBtn">Entrar</button>
+
+        <div class="link-registro">
+          <p>Não tem conta? <a href="javascript:void(0)" class="link-placeholder">Registrar</a></p>
+        </div>
+      </form>
+    </main>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
